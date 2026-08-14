@@ -1,0 +1,10 @@
+{
+  "id": "2x_GB",
+  "name": "2x GB Soundchip Recomposition",
+  "version": "0.1",
+  "entry": "main.lua",
+  "api": 2,
+  "category": "AUDIO",
+  "experimental": true,
+  "description": "A Work-In-Progress recomposition of the original soundtrack onto two Gameboy soundchips."
+}
